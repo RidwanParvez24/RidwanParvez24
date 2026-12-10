@@ -1,9 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0B2545&height=170&section=header&text=Ridwan%20Parvez&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Business%20Analyst%20%26%20ERP%20Consultant&descSize=20&descAlignY=60" alt="Ridwan Parvez"/>
+<img src="assets/banner.svg" alt="Ridwan Parvez, Business Analyst and ERP Consultant" width="100%"/>
 
-**Business Analyst & ERP Consultant** | Requirements, Process Modeling & Solution Architecture | Power BI, SQL, Python & AI
-**Sr. Executive @ FAKIR APPARELS** | **Founder, INSIGHT EDGE ANALYTICS**
+<p align="center">
+<b>Business Analyst &amp; ERP Consultant</b> | Requirements, Process Modeling &amp; Solution Architecture | Power BI, SQL, Python &amp; AI<br/>
+<b>Sr. Executive @ FAKIR APPARELS</b> | <b>Founder, INSIGHT EDGE ANALYTICS</b>
+</p>
 
 <a href="https://github.com/RidwanParvez24"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=Business+before+technology.;Data+behind+every+decision.;How+your+business+runs.+What+it+needs.+The+solution%2C+built+on+data." alt="Typing animation"/></a>
 
@@ -204,6 +206,6 @@ Book a **free 30-minute business review**. We will map how your business runs to
 [![Book a call](https://img.shields.io/badge/Book%20a%20Free%20Review-calendly.com%2Fridwanparvez24-0A66C2?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://calendly.com/ridwanparvez24/business-review)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B880%201845%20811009-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801845811009)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:0A66C2&height=100&section=footer" alt="footer"/>
+<img src="assets/footer.svg" alt="" width="100%"/>
 
 </div>
