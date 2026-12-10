@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0B2545&height=170&section=header&text=Ridwan%20Parvez&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Business%20Analyst%20%7C%20ERP%20Consultant%20%7C%20Founder%20of%20INSIGHT%20EDGE%20ANALYTICS&descSize=15&descAlignY=60" alt="Ridwan Parvez"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:0B2545&height=170&section=header&text=Ridwan%20Parvez&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Business%20Analyst%20%26%20ERP%20Consultant&descSize=20&descAlignY=60" alt="Ridwan Parvez"/>
+
+**Business Analyst & ERP Consultant** | Requirements, Process Modeling & Solution Architecture | Power BI, SQL, Python & AI
+**Sr. Executive @ FAKIR APPARELS** | **Founder, INSIGHT EDGE ANALYTICS**
 
 <a href="https://github.com/RidwanParvez24"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=700&lines=Business+before+technology.;Data+behind+every+decision.;How+your+business+runs.+What+it+needs.+The+solution%2C+built+on+data." alt="Typing animation"/></a>
 
