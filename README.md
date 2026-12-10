@@ -19,6 +19,43 @@
 
 ---
 
+<div align="center">
+
+## ⭐ Featured Project
+
+### [5.8% hidden fabric over-use found across 1,596 closed orders, on one page](https://github.com/RidwanParvez24/order-closing-statement-rmg)
+*How an Order Closing Statement turned scattered department sheets into one trusted view of every closed order*
+
+<a href="https://github.com/RidwanParvez24/order-closing-statement-rmg"><img src="https://raw.githubusercontent.com/RidwanParvez24/order-closing-statement-rmg/main/images/01-home.png" alt="Order Closing Statement, Power BI home page" width="92%"/></a>
+
+| 📦 **1,596** closed orders in one statement | 👕 **~26.5M pcs** traced order → cut → ship | 🧵 **5.8%** fabric over-use now visible |
+|:-:|:-:|:-:|
+| 🪡 **~237 tonnes** leftover fabric located | 🚚 **40%** on-time shipment flagged | 📑 **11 pages** portfolio → single job |
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![ERP data](https://img.shields.io/badge/ERP%20Data-444444?style=flat-square)
+![BPMN](https://img.shields.io/badge/Process%20Mapping%20%26%20Gap%20Analysis-0B2545?style=flat-square)
+
+[![Read the case study](https://img.shields.io/badge/Read%20the%20Full%20Case%20Study-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RidwanParvez24/order-closing-statement-rmg)
+
+<details>
+<summary><b>📸 See more screens</b></summary>
+<br/>
+
+<img src="https://raw.githubusercontent.com/RidwanParvez24/order-closing-statement-rmg/main/images/02-executive-summary.png" alt="Executive Summary" width="90%"/>
+<img src="https://raw.githubusercontent.com/RidwanParvez24/order-closing-statement-rmg/main/images/03-loss-analysis.png" alt="Loss Analysis" width="90%"/>
+<img src="https://raw.githubusercontent.com/RidwanParvez24/order-closing-statement-rmg/main/images/04-management-view.png" alt="Management View" width="90%"/>
+
+<sub>Client, buyer and style names are kept confidential.</sub>
+
+</details>
+
+</div>
+
+---
+
 ## 👋 Hi, I'm Ridwan Parvez
 
 **Ridwan Parvez**, **Senior Executive (Business Analyst) at Fakir Apparels Ltd.**, **ERP Consultant** and **Founder of INSIGHT EDGE ANALYTICS**.
@@ -184,6 +221,7 @@ We turn scattered Excel files and disconnected systems into **clear processes, t
 
 | Project | Focus | Tools |
 |---|---|---|
+| **[Order Closing Statement (RMG)](https://github.com/RidwanParvez24/order-closing-statement-rmg)** | Power BI case study: one trusted view of every closed order, with fabric over-use and process-loss alerts | Power BI · SQL · Excel · ERP data |
 | **[Retail Analytics Engine: Coffee Shop Sales](https://github.com/RidwanParvez24/Retail_Analytics_Engine_Coffee_Shops_Sales)** | Retail sales analysis and actionable insights for shop performance | Power BI · SQL |
 | **[Blinkit Data Analytics](https://github.com/RidwanParvez24/Blinkit_Data_Analytics)** | Quick-commerce and retail analytics | Power BI |
 | **[Financial Dashboard: Credit Card Analytics](https://github.com/RidwanParvez24/Financial_Dashboard_Credit_Card_Analytics)** | Credit card performance dashboard | Power BI |
