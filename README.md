@@ -21,9 +21,9 @@
 
 <div align="center">
 
-## ⭐ Featured Project
+## ⭐ Featured Projects
 
-### [5.8% hidden fabric over-use found across 1,596 closed orders, on one page](https://github.com/RidwanParvez24/order-closing-statement-rmg)
+### 🥇 Project 1: [5.8% hidden fabric over-use found across 1,596 closed orders, on one page](https://github.com/RidwanParvez24/order-closing-statement-rmg)
 *How an Order Closing Statement turned scattered department sheets into one trusted view of every closed order*
 
 <a href="https://github.com/RidwanParvez24/order-closing-statement-rmg"><img src="https://raw.githubusercontent.com/RidwanParvez24/order-closing-statement-rmg/main/images/01-home.png" alt="Order Closing Statement, Power BI home page" width="92%"/></a>
@@ -49,6 +49,38 @@
 <img src="https://raw.githubusercontent.com/RidwanParvez24/order-closing-statement-rmg/main/images/04-management-view.png" alt="Management View" width="90%"/>
 
 <sub>Client, buyer and style names are kept confidential.</sub>
+
+</details>
+
+---
+
+### 🥈 Project 2: [37 ERP controls that stop quantity leakage from cutting to ex-factory](https://github.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model)
+*Process modeling and ERP validation design for a knit garment factory, from fabric issue to shipment*
+
+<a href="https://github.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model"><img src="https://raw.githubusercontent.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model/main/01-process-model/diagrams/part-e-input-sewing-wash.png" alt="BPMN process model: input, sewing and wash" width="92%"/></a>
+
+| 🔄 **24** process steps modeled end to end | 🏭 **14** sections, each with its own swimlane | 📐 **7** BPMN diagrams (6 parts + 1 redesign) |
+|:-:|:-:|:-:|
+| ✅ **37** validation rules at every input and output | 🔗 **2** sub-contract routes kept inside WIP | 🔁 **1** job-to-job fabric transfer redesign |
+
+![SAP Signavio](https://img.shields.io/badge/SAP%20Signavio-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![BPMN 2.0](https://img.shields.io/badge/BPMN%202.0-0B2545?style=flat-square)
+![Gap Analysis](https://img.shields.io/badge/Gap%20Analysis-0B2545?style=flat-square)
+![ERP Validation](https://img.shields.io/badge/ERP%20Validation%20Rules-444444?style=flat-square)
+![UAT](https://img.shields.io/badge/UAT%20Test%20Cases-0B2545?style=flat-square)
+
+[![Read the case study](https://img.shields.io/badge/Read%20the%20Full%20Case%20Study-0A66C2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model)
+
+<details>
+<summary><b>📸 See more process diagrams</b></summary>
+<br/>
+
+<img src="https://raw.githubusercontent.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model/main/01-process-model/diagrams/part-a-stock-check-to-relaxation.png" alt="Part A: stock check to relaxation" width="90%"/>
+<img src="https://raw.githubusercontent.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model/main/01-process-model/diagrams/part-b-marker-lay-cutting.png" alt="Part B: marker, lay and cutting" width="90%"/>
+<img src="https://raw.githubusercontent.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model/main/01-process-model/diagrams/part-f-iron-finishing-delivery.png" alt="Part F: iron, finishing and delivery" width="90%"/>
+<img src="https://raw.githubusercontent.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model/main/01-process-model/diagrams/proposed-fabric-transfer-between-jobs.png" alt="Proposed fabric transfer between jobs" width="90%"/>
+
+<sub>Client name, buyers and quantities are kept confidential.</sub>
 
 </details>
 
@@ -222,6 +254,7 @@ We turn scattered Excel files and disconnected systems into **clear processes, t
 | Project | Focus | Tools |
 |---|---|---|
 | **[Order Closing Statement (RMG)](https://github.com/RidwanParvez24/order-closing-statement-rmg)** | Power BI case study: one trusted view of every closed order, with fabric over-use and process-loss alerts | Power BI · SQL · Excel · ERP data |
+| **[RMG Cutting to Ex-Factory Process Model](https://github.com/RidwanParvez24/rmg-cutting-to-exfactory-process-model)** | BPMN process model, gap analysis and 37 ERP validation rules to stop quantity leakage | SAP Signavio · BPMN 2.0 · ERP · UAT |
 | **[Retail Analytics Engine: Coffee Shop Sales](https://github.com/RidwanParvez24/Retail_Analytics_Engine_Coffee_Shops_Sales)** | Retail sales analysis and actionable insights for shop performance | Power BI · SQL |
 | **[Blinkit Data Analytics](https://github.com/RidwanParvez24/Blinkit_Data_Analytics)** | Quick-commerce and retail analytics | Power BI |
 | **[Financial Dashboard: Credit Card Analytics](https://github.com/RidwanParvez24/Financial_Dashboard_Credit_Card_Analytics)** | Credit card performance dashboard | Power BI |
