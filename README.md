@@ -27,19 +27,80 @@ I work where **business meets technology**. I learn how a business really runs, 
 
 > **Business before technology. Data behind every decision.**
 
-| | |
-|---|---|
-| 🎯 **Role** | Senior Executive (Business Analyst) at Fakir Apparels Ltd. · ERP Consultant · Founder, INSIGHT EDGE ANALYTICS |
-| 🧭 **Approach** | Business before technology: understand how the business runs, define what it needs, then design the solution |
-| 🔁 **How I work** | Strategic analysis → Requirements → Process modeling → Solution design → Build & validate (UAT) → Implementation & KPI tracking |
-| 📋 **Business analysis** | Stakeholder management · Interviews & workshops · BRD/BRS · Functional & non-functional requirements · User stories · BPMN as-is / to-be · Gap analysis · UAT |
-| ⚙️ **SDLC** | Agile · Waterfall · SAP Activate, chosen to fit the project |
-| 🛠️ **Build with** | ERP · Power BI (DAX, Power Query) · Oracle SQL · MySQL · Python · Advanced Excel · ETL · AI workflows & tools |
-| 🏭 **Industries** | Apparel & Manufacturing · Retail & E-Commerce |
-| 📦 **What I deliver** | ERP implementation & UAT · Process maps & gap analysis · Requirements & solution design · Factory-wide MIS · Power BI, SQL & AI solutions |
-| ⚡ **Impact** | Factory-wide MIS: **20 days → same day**, **90%+ less manual work** |
-| 🌍 **Serving** | Bangladesh · UAE · UK · USA |
-| 📩 **Available for** | Free 30-minute business review · ERP & BA consulting · Power BI & data solutions |
+<div align="center">
+
+[![Role](https://img.shields.io/badge/Role-Business%20Analyst%20%26%20ERP%20Consultant-0A66C2?style=for-the-badge)](#-how-i-work)
+[![Industry](https://img.shields.io/badge/Industry-Apparel%20%7C%20Retail%20%7C%20E--Commerce-0B2545?style=for-the-badge)](#-industries--solutions)
+[![Serving](https://img.shields.io/badge/Serving-BD%20%C2%B7%20UAE%20%C2%B7%20UK%20%C2%B7%20USA-2ea44f?style=for-the-badge)](#-lets-talk)
+[![Impact](https://img.shields.io/badge/Impact-MIS%3A%2020%20days%20%E2%86%92%20same%20day-F2C811?style=for-the-badge&labelColor=444)](#-what-i-deliver)
+
+**Click any card below to expand it** 👇
+
+</div>
+
+<details open>
+<summary><b>🎯 Role &amp; Approach</b></summary>
+<br/>
+
+- **Role:** Senior Executive (Business Analyst) at **Fakir Apparels Ltd.** · ERP Consultant · Founder, **INSIGHT EDGE ANALYTICS**
+- **Approach:** Business before technology. Understand how the business runs, define what it needs, then design the solution.
+
+</details>
+
+<details>
+<summary><b>🔁 How I work</b> (6-step flow)</summary>
+<br/>
+
+`Strategic analysis` → `Requirements` → `Process modeling` → `Solution design` → `Build & validate (UAT)` → `Implementation & KPI tracking`
+
+</details>
+
+<details>
+<summary><b>📋 Business analysis skills</b></summary>
+<br/>
+
+![Stakeholders](https://img.shields.io/badge/Stakeholder%20Management-0B2545?style=flat-square)
+![Interviews](https://img.shields.io/badge/Interviews%20%26%20Workshops-0B2545?style=flat-square)
+![BRD](https://img.shields.io/badge/BRD%20%2F%20BRS-0B2545?style=flat-square)
+![Requirements](https://img.shields.io/badge/Functional%20%26%20Non--functional%20Requirements-0B2545?style=flat-square)
+![User stories](https://img.shields.io/badge/User%20Stories-0B2545?style=flat-square)
+![BPMN](https://img.shields.io/badge/BPMN%20As--is%20%2F%20To--be-0B2545?style=flat-square)
+![Gap](https://img.shields.io/badge/Gap%20Analysis-0B2545?style=flat-square)
+![UAT](https://img.shields.io/badge/UAT-0B2545?style=flat-square)
+
+**SDLC:** Agile · Waterfall · SAP Activate, chosen to fit the project
+
+</details>
+
+<details>
+<summary><b>🛠️ Build with</b></summary>
+<br/>
+
+ERP · Power BI (DAX, Power Query) · Oracle SQL · MySQL · Python · Advanced Excel · ETL · AI workflows & tools
+
+</details>
+
+<details>
+<summary><b>📦 What I deliver</b></summary>
+<br/>
+
+- ✅ ERP implementation & UAT
+- ✅ Process maps & gap analysis
+- ✅ Requirements & solution design
+- ✅ Factory-wide MIS: **20 days → same day, 90%+ less manual work**
+- ✅ Power BI, SQL & AI solutions
+
+</details>
+
+<details>
+<summary><b>📩 Work with me</b></summary>
+<br/>
+
+Free 30-minute business review · ERP & BA consulting · Power BI & data solutions
+
+**[Book a free review →](https://calendly.com/ridwanparvez24/business-review)**
+
+</details>
 
 ---
 
