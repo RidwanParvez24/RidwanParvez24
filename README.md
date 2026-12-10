@@ -6,7 +6,7 @@
 
 <br/>
 
-[![Book a free review](https://img.shields.io/badge/Free%2030--min%20Business%20Review-0A66C2?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://topmate.io/ridwan_parvez)
+[![Book a free review](https://img.shields.io/badge/Free%2030--min%20Business%20Review-0A66C2?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://calendly.com/ridwanparvez24/business-review)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B880%201845%20811009-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801845811009)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ridwan-parvez/)
 
@@ -198,7 +198,7 @@ Book a **free 30-minute business review**. We will map how your business runs to
 
 <div align="center">
 
-[![Book a call](https://img.shields.io/badge/Book%20a%20Free%20Review-topmate.io%2Fridwan__parvez-0A66C2?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://topmate.io/ridwan_parvez)
+[![Book a call](https://img.shields.io/badge/Book%20a%20Free%20Review-calendly.com%2Fridwanparvez24-0A66C2?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://calendly.com/ridwanparvez24/business-review)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B880%201845%20811009-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801845811009)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2545,100:0A66C2&height=100&section=footer" alt="footer"/>
